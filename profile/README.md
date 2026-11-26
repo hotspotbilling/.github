@@ -1,65 +1,92 @@
-[![GitHub Sponsor](https://img.shields.io/github/sponsors/ibnux?label=Sponsor&logo=GitHub)](https://github.com/sponsors/ibnux)
+<div align="center">
 
-# Hotspot Billing 👋
+# Hotspot Billing
 
-Hi, My Name is [ibnux](https://github.com/ibnux)
+**Open-source billing for Mikrotik Hotspot & PPPoE — home of PHPNuxBill, its plugins and payment gateways.**
 
-This Organization to organize PHPNuxBill Project and all the plugin
+[![GitHub Sponsor](https://img.shields.io/github/sponsors/ibnux?label=Sponsor&logo=githubsponsors&color=ea4aaa)](https://github.com/sponsors/ibnux)
+[![Telegram](https://img.shields.io/badge/Telegram-Community-26A5E4?logo=telegram&logoColor=white)](https://t.me/phpnuxbill)
+[![Discussions](https://img.shields.io/badge/GitHub-Discussions-181717?logo=github)](https://github.com/hotspotbilling/phpnuxbill/discussions)
+[![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)](https://github.com/hotspotbilling/phpnuxbill)
 
-## PHPNuxBill
+Created by [**@ibnux**](https://github.com/ibnux) · Maintained by [**@Focuslinkstech**](https://github.com/Focuslinkstech)
 
-- [PHPNuxBill Public Repo](https://github.com/hotspotbilling/phpnuxbill)
-- ~~[PHPNuxBill Private Repo for Sponsor](https://github.com/hotspotbilling/phpnuxbill-private)~~    
-   ~~Private get the latest only update, and can request any feature directly to [ibnux](https://github.com/ibnux)~~
+</div>
 
-Private Repo only for development purpose, any unfinished update will be on private, any request features will be charge by man days work.
+---
 
-> If you like this Software just donate me and i will still maintenance it
+## Projects
 
-## Login Template
+| Project | Description |
+|---|---|
+| [**PHPNuxBill**](https://github.com/hotspotbilling/phpnuxbill) | The main billing app: Hotspot, PPPoE, vouchers, RADIUS and the customer portal |
+| [**Mikrotik Login Template**](https://github.com/hotspotbilling/phpnuxbill-mikrotik-login-template) | Official hotspot login page for Mikrotik |
 
-- [Official Mikrotik Login Template](https://github.com/hotspotbilling/phpnuxbill-mikrotik-login-template)
+> [!NOTE]
+> The private repository is for development only. Unfinished updates land there first. Feature requests are paid and priced in man-days.
 
-## Payment Gateway
+## Routely: Messaging & VPN for PHPNuxBill
 
-- [Tripay.com](https://github.com/hotspotbilling/phpnuxbill-tripay) | Indonesia
-- [Xendit.com](https://github.com/hotspotbilling/phpnuxbill-xendit) | Indonesia and Philippine
-- [Duitku.com](https://github.com/hotspotbilling/phpnuxbill-duitku) | Indonesia
-- [PayPal.com](https://github.com/hotspotbilling/phpnuxbill-paypal) | Country supported by paypal
-- [bkash.com](https://github.com/hotspotbilling/phpnuxbill-bkash) | Bangladesh
-- [Others](https://github.com/orgs/hotspotbilling/repositories?q=payment+gateway)
+<a href="https://routely.focuslinkstech.com.ng/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://routely.focuslinkstech.com.ng/assets/img/routely-shield-logo-dark.svg">
+    <img src="https://routely.focuslinkstech.com.ng/assets/img/routely-shield-logo.svg" alt="Routely by Focuslinks" width="220">
+  </picture>
+</a>
 
-## Plugin
+[**Routely**](https://routely.focuslinkstech.com.ng/) by Focuslinks plugs into PHPNuxBill and takes care of the parts that are hard to run yourself:
 
-- [Mikrotik Import](https://github.com/hotspotbilling/phpnuxbill-plugin-mikrotik-import)
-- [Others](https://github.com/orgs/hotspotbilling/repositories?q=plugin)
+- **SMS:** send through your own Android phone or through Termii, Africa's Talking or Twilio, and spread messages across several gateways with per-gateway limits
+- **WhatsApp:** connect your numbers and manage message templates
+- **Delivery reports:** see which messages were actually delivered
+- **VPN:** reach your Mikrotik routers from anywhere through secure tunnels and port forwards
 
-## Free Whatsapp and SMS Gateway
- [https://wa.nux.my.id/login](https://wa.nux.my.id/login)  
- using your own phone
+The plugin is free to install, and there is a free plan to start on.
 
-## Need Help? 
+<a href="https://routely.focuslinkstech.com.ng/"><img src="https://img.shields.io/badge/Try_Routely_free-0f766e?style=for-the-badge&logoColor=white" alt="Try Routely free"></a>
 
-- [Telegran Support](https://t.me/phpnuxbill)   
-  For any problem with phpnuxbill installation
+## Payment Gateways
 
-- [PHPNuxBill Support](https://github.com/hotspotbilling/phpnuxbill/discussions)   
-  For any problem with phpnuxbill installation
+| Gateway | Region |
+|---|---|
+| [Tripay](https://github.com/hotspotbilling/phpnuxbill-tripay) | 🇮🇩 Indonesia |
+| [Xendit](https://github.com/hotspotbilling/phpnuxbill-xendit) | 🇮🇩 Indonesia · 🇵🇭 Philippines |
+| [Duitku](https://github.com/hotspotbilling/phpnuxbill-duitku) | 🇮🇩 Indonesia |
+| [PayPal](https://github.com/hotspotbilling/phpnuxbill-paypal) | 🌍 Every country PayPal supports |
+| [bKash](https://github.com/hotspotbilling/phpnuxbill-bkash) | 🇧🇩 Bangladesh |
 
-- [Ask for help](https://github.com/hotspotbilling/.github/discussions)   
-  free Support and Discuss your Idea for Plugin and Payment Gateway
+[Browse all payment gateways](https://github.com/orgs/hotspotbilling/repositories?q=payment+gateway)
 
-## Need Paid Technical Support?
+## Plugins
 
-[Telegram](https://t.me/ibnux)   
-Any Technical chat directly to me, it cost $50 
+- [Mikrotik Import](https://github.com/hotspotbilling/phpnuxbill-plugin-mikrotik-import): import existing users and profiles from your router
 
-## Be a sponsor for this project
+[Browse all plugins](https://github.com/orgs/hotspotbilling/repositories?q=plugin)
 
-- [Github Sponsor](https://github.com/sponsors/ibnux)
+## Free WhatsApp & SMS Gateway
 
-## Sponsors
+Send WhatsApp messages and SMS from your own phone: **[wa.nux.my.id](https://wa.nux.my.id/login)**
 
-- [mlink.id](https://mlink.id)
-- [Mixradius](https://mixradius.com/?utm_source=hotspotbilling-ibnux)
-- [@sonyinside](https://github.com/sonyinside)
+## Need Help?
+
+| Channel | Use it for |
+|---|---|
+| [💬 Telegram Group](https://t.me/phpnuxbill) | Installation problems and community chat |
+| [🗨️ PHPNuxBill Discussions](https://github.com/hotspotbilling/phpnuxbill/discussions) | Installation problems and bug reports |
+| [💡 Ideas & Help](https://github.com/hotspotbilling/.github/discussions) | Free support and ideas for new plugins and payment gateways |
+| [🛠️ Paid Support · ibnux](https://t.me/ibnux) | One-to-one technical help from the creator for **$50** |
+| [🛠️ Paid Support · Focuslinkstech](https://t.me/focuslinkstech) | Installation, setup and custom work from the maintainer, price on request |
+
+## Support the Project
+
+If PHPNuxBill helps your business, please support the people behind it:
+
+- **Sponsor the creator.** GitHub Sponsorship for ibnux keeps PHPNuxBill going.
+- **Support the maintainer.** Buying plugins, themes and payment gateways from the Focuslinks shop funds ongoing maintenance.
+
+<a href="https://github.com/sponsors/ibnux"><img src="https://img.shields.io/badge/Sponsor_ibnux-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor ibnux on GitHub"></a>
+<a href="https://shop.focuslinkstech.com.ng/"><img src="https://img.shields.io/badge/Focuslinks_Shop-0f766e?style=for-the-badge" alt="Focuslinks Shop"></a>
+
+### Sponsors
+
+[**mlink.id**](https://mlink.id) · [**Mixradius**](https://mixradius.com/?utm_source=hotspotbilling-ibnux) · [**@sonyinside**](https://github.com/sonyinside)
