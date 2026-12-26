@@ -43,7 +43,7 @@ Created by [**@ibnux**](https://github.com/ibnux) · Maintained by [**@Focuslink
 
 The plugin is free to install, and there is a free plan to start on.
 
-<a href="https://routely.focuslinkstech.com.ng/"><img src="https://img.shields.io/badge/Try_Routely_free-0f766e?style=for-the-badge&logoColor=white" alt="Try Routely free"></a>
+<a href="https://routely.focuslinkstech.com.ng/download/"><img src="https://img.shields.io/badge/Try_Routely_free-0f766e?style=for-the-badge&logoColor=white" alt="Try Routely free"></a>
 
 ## Payment Gateways
 
